@@ -29,7 +29,7 @@
 #   buildah build --build-arg BASE_IMAGE=ghcr.io/ublue-os/silverblue-main:45
 #
 # (build.yml: workflow_dispatch with base_image publishes :trial only.)
-ARG BASE_IMAGE=ghcr.io/ublue-os/silverblue-main:44
+ARG BASE_IMAGE=ghcr.io/ublue-os/silverblue-main:45@sha256:2ae7ea7a90dc0b643ec0db7d9aa9fcae7cde572add82314b36e3f269e962ce03
 
 # ----- Build context: scripts that should NOT end up in the final image -----
 FROM scratch AS ctx

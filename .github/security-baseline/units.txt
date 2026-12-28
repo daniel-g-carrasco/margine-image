@@ -104,6 +104,8 @@ etc/systemd/system/sockets.target.wants/virtvboxd.socket
 etc/systemd/system/sockets.target.wants/virtxend-admin.socket
 etc/systemd/system/sockets.target.wants/virtxend-ro.socket
 etc/systemd/system/sockets.target.wants/virtxend.socket
+etc/systemd/system/sysinit.target.wants/bootc-update-ca-trust.service
+etc/systemd/system/sysinit.target.wants/bootc-update-crypto-policies.service
 etc/systemd/system/sysinit.target.wants/fips-crypto-policy-overlay.service
 etc/systemd/system/sysinit.target.wants/iscsi-onboot.service
 etc/systemd/system/sysinit.target.wants/iscsi-starter.service

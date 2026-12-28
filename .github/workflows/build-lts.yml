@@ -256,7 +256,7 @@ jobs:
           echo "ref=${IMG_FULL}@${DIGEST}" >> "$GITHUB_OUTPUT"
 
       - name: Install cosign
-        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6  # v4.1.2
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab  # v4.1.4
 
       # Signing (2026-10-07). This variant was pushed UNSIGNED since it
       # existed: only build.yml had a sign job. Harmless while no device

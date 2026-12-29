@@ -119,9 +119,12 @@ fi
 
 REBOOT_ARGS=(-no-reboot)
 if (( ALLOW_REBOOT )); then REBOOT_ARGS=(); fi
+# The main CachyOS kernel targets x86-64-v3. KVM alone still presents
+# qemu64 without AVX, so 7.4 faults in nap_fpu_check before userspace.
+# Use the runner CPU for both disk and ISO boots.
 rm -f qemu.pid "$LOG"
 qemu-system-x86_64 \
-  -enable-kvm \
+  -enable-kvm -cpu host \
   -m "$MEM" -smp 4 \
   -machine "$MACHINE" \
   "${SB_ARGS[@]}" \

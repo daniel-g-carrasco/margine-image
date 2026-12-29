@@ -81,25 +81,25 @@ Initial XDG mapping:
 | XDG directory | Target |
 | --- | --- |
 | Desktop | `$HOME/` |
-| Downloads | `$HOME/data/inbox/10-downloads` |
+| Downloads | `$HOME/scratch/downloads` |
 | Documents | `$HOME/data/personal` |
 | Pictures | `$HOME/data/media/photos` |
 | Music | `$HOME/data/media/audio` |
 | Videos | `$HOME/data/media/video` |
 | Templates | `$HOME/data/templates` |
 | Public | `$HOME/data/shared` |
-| Projects | `$HOME/data/projects` |
+| Projects | `$HOME/dev` |
 
 Initial GTK/Nautilus bookmarks:
 
 ```text
 ~/data/personal              Documents
-~/data/inbox/10-downloads    Downloads
+~/scratch/downloads    Downloads
 ~/data/media/photos          Pictures
 ~/data/media/audio           Music
 ~/data/media/video           Videos
 ~/data/shared                Shared
-~/data/projects              Projects
+~/data/work                  Work
 ~/dev                        Development
 ~/scratch                    Scratch
 ```

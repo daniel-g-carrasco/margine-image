@@ -98,8 +98,8 @@ toggle that Margine doesn't need (see
 [ADR 0005](adr/0005-base-on-bluefin-dx.md#terminology-clarification)).
 
 ```sh
-mkdir -p ~/data/inbox/10-downloads
-curl -L -o ~/data/inbox/10-downloads/bluefin-stable-x86_64.iso \
+mkdir -p ~/scratch/downloads
+curl -L -o ~/scratch/downloads/bluefin-stable-x86_64.iso \
     https://download.projectbluefin.io/bluefin-stable-x86_64.iso
 
 # Optional checksum verify
@@ -124,7 +124,7 @@ virt-install \
     --disk size=64,format=qcow2 \
     --boot uefi,firmware.feature0.name=secure-boot,firmware.feature0.enabled=yes,loader.secure=yes \
     --tpm backend.type=emulator,backend.version=2.0,model=tpm-crb \
-    --cdrom ~/data/inbox/10-downloads/bluefin-stable-x86_64.iso \
+    --cdrom ~/scratch/downloads/bluefin-stable-x86_64.iso \
     --os-variant silverblue-rawhide \
     --graphics spice \
     --network network=default \

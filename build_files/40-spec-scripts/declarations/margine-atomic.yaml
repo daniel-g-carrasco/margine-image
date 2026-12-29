@@ -1136,7 +1136,7 @@ home:
     MUSIC: "$HOME/data/media/audio"
     PICTURES: "$HOME/data/media/photos"
     VIDEOS: "$HOME/data/media/video"
-    PROJECTS: "$HOME/data/projects"
+    PROJECTS: "$HOME/dev"
   bookmarks:
     - path: "$HOME/data/personal"
       label: Documents
@@ -1150,8 +1150,8 @@ home:
       label: Videos
     - path: "$HOME/data/shared"
       label: Shared
-    - path: "$HOME/data/projects"
-      label: Projects
+    - path: "$HOME/data/work"
+      label: Work
     - path: "$HOME/dev"
       label: Development
     - path: "$HOME/scratch"

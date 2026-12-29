@@ -297,7 +297,7 @@ After the subvolumes are in place, set the XDG directories to point into
 
 ```ini
 XDG_DESKTOP_DIR="$HOME/"
-XDG_DOWNLOAD_DIR="$HOME/data/inbox/10-downloads"
+XDG_DOWNLOAD_DIR="$HOME/scratch/downloads"
 XDG_TEMPLATES_DIR="$HOME/data/templates"
 XDG_PUBLICSHARE_DIR="$HOME/data/shared"
 XDG_DOCUMENTS_DIR="$HOME/data/personal"
@@ -309,12 +309,12 @@ XDG_VIDEOS_DIR="$HOME/data/media/video"
 Create the directory tree:
 
 ```sh
-mkdir -p ~/data/inbox/10-downloads
+mkdir -p ~/scratch/downloads
 mkdir -p ~/data/templates
 mkdir -p ~/data/shared
 mkdir -p ~/data/personal
 mkdir -p ~/data/media/{audio,photos,video}
-mkdir -p ~/data/projects
+mkdir -p ~/data/work
 ```
 
 `~/dev` and `~/scratch` already exist as subvolume roots from the post-install
